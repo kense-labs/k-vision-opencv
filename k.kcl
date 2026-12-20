@@ -1,6 +1,6 @@
 package {
     name = "vision_opencv"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1781 K 视觉算子绑定 (科学计算与智能 / 视觉计算)"

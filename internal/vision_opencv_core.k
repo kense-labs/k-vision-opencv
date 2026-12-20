@@ -1,4 +1,4 @@
-namespace core;
+namespace vision_opencv_core;
 
 import std;
 

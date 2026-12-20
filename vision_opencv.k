@@ -1,7 +1,7 @@
 namespace vision_opencv;
 
 import std;
-import .internal.core;
+import .internal.vision_opencv_core;
 
 struct FrameOut {
     ok:            bool    = false,
@@ -34,7 +34,7 @@ fn process_frame(pixels: const i64[:], w: i64, h: i64, op: i64, thresh: i64) -> 
                 v = 255 - p;
             } else {
                 let prev = if c > 0 { pixels[idx - 1] } else { pixels[idx] };
-                v = core::abs_i(pixels[idx] - prev);
+                v = vision_opencv_core::abs_i(pixels[idx] - prev);
             }
             res.out[idx] = v;
             if v > 0 { res.active_pixels += 1; }

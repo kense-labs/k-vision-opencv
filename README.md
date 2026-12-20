@@ -1,6 +1,6 @@
 # k-vision-opencv
 
-K1781 · 视觉算子绑定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1781 · 视觉算子绑定 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 灰度图像帧算子内核（阈值二值化 / 3x3 盒滤波 / 梯度幅值），提前拦截空图与越界尺寸。
 
@@ -11,7 +11,7 @@ K1781 · 视觉算子绑定 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vision_opencv;`：
 
 ```sh
-k add kense-labs/k-vision-opencv --version "^0.1.0"
+k add kense-labs/k-vision-opencv --version "^0.1.1"
 k lock
 k audit
 ```

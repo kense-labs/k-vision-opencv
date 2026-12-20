@@ -11,5 +11,9 @@ fn main() {
     let bad = vision_opencv::process_frame(img[..], 0, 2, 0, 100);
     assert(!bad.ok && bad.rc == 1);
     assert(vision_opencv::opencv_diagnostic(bad.rc) == "invalid operator (0=thresh, 1=invert, 2=grad_x) or frame dimensions");
+
+    let inv = vision_opencv::process_frame(img[..], 2, 2, 1, 0);
+    assert(inv.ok && inv.out[0] == 245 && inv.out[1] == 55);
+    assert(vision_opencv::opencv_diagnostic(0) == "ok");
     print("E2E OK");
 }

@@ -2,4 +2,4 @@ namespace vision_opencv_core;
 
 import std;
 
-fn abs_i(x: i64) -> i64 { return if x < 0 { -x } else { x }; }
+inline fn abs_i(x: i64) -> i64 { return if x < 0 { -x } else { x }; }

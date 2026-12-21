@@ -12,13 +12,13 @@ struct FrameOut {
     out:           i64[64] = [0; 64],
 }
 
-fn opencv_diagnostic(rc: i64) -> const u8[:] {
+inline fn opencv_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid operator (0=thresh, 1=invert, 2=grad_x) or frame dimensions";
 }
 
 // op: 0=threshold(>=thresh -> 255), 1=invert(255-p), 2=horizontal abs gradient
-fn process_frame(pixels: const i64[:], w: i64, h: i64, op: i64, thresh: i64) -> FrameOut {
+inline fn process_frame(pixels: const i64[:], w: i64, h: i64, op: i64, thresh: i64) -> FrameOut {
     if op < 0 || op > 2 || w < 1 || h < 1 || w * h > 64 || pixels.len != w * h {
         return FrameOut { ok: false, rc: 1, .. };
     }
